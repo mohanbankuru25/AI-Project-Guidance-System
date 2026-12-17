@@ -1,0 +1,23 @@
+# Python & Virtual Environments
+backend/.venv/
+venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Node / Vite Frontend
+frontend/node_modules/
+frontend/dist/
+*.tsbuildinfo
+
+# Environment Secrets (never commit real credentials)
+.env
+.env.*
+!.env.example
+backend/.env
+frontend/.env
+
+# IDE
+.vscode/
+.idea/
